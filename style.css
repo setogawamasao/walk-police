@@ -98,5 +98,5 @@ tbody th{min-width:8em}
 .vs p.no{color:var(--sub);background:#f6f8fa}
 .vs p.yes{font-weight:700;border-left:3px solid var(--ink)}
 .vs h3.yes{border-left:3px solid var(--ink)}
-.vs .pic{border-top:1px solid #cfd8e2;line-height:0}.vs .pic img{width:100%;height:auto;display:block}.vs .pic.yes{border-left:3px solid var(--ink)}
+.vs p img{display:block;width:100%;height:auto;border-radius:12px;margin:2px 0 12px}
 @media(max-width:800px){.vs h3,.vs p{padding:12px 14px;font-size:15px}.vs h3{font-size:16px}}
