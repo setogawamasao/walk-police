@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walk Police | The Apple Watch app that gets you walking every hour</title>
+<meta name="description" content="Walk Police splits your daily step goal into hourly targets. Fall short, and an officer turns up on your Apple Watch.">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="en.css">
+</head>
+<body>
+<div class="top">
+<header class="in bar"><a class="name" href="index.html"><img src="../images/icon.png" alt="">Walk Police</a><a href="guide.html">How to use</a></header>
+<div class="in hero">
+<div>
+<h1>Stand up.<br>Walk.<br>2 minutes to go.</h1>
+<p>Walk Police is an Apple Watch app that splits your daily step goal into hourly targets. Fall short, and an officer turns up on your wrist.</p>
+<!-- 公開したら、下のボタンの前に App Store へのリンクを入れ、「Coming soon」を消す -->
+<a class="btn" href="guide.html">See how it works</a>
+<span class="soon">Coming soon to the App Store. Requires watchOS 10 or later.</span>
+</div>
+<div class="who"><img src="../images/male-angry.png" alt="A male police officer glaring at you"></div>
+</div>
+</div>
+<div class="tape" aria-hidden="true"><span>KEEP WALKING</span><span>WALKING ZONE</span><span>KEEP WALKING</span><span>NO SITTING</span><span>KEEP WALKING</span><span>WALKING ZONE</span><span>KEEP WALKING</span><span>NO SITTING</span><span>KEEP WALKING</span><span>WALKING ZONE</span><span>KEEP WALKING</span><span>NO SITTING</span></div>
+
+<main>
+<section class="vsec"><div class="in">
+<h2>With it, and without it.</h2>
+<p class="after">The same day can go two ways.</p>
+<div class="vs">
+<h3 class="no">Without the app</h3><h3 class="yes">With the app</h3>
+<p class="no">Suddenly it's evening, and you're nowhere near your steps.</p><p class="yes">Hourly targets get you walking a little at a time, all day.</p>
+<p class="no">“8,000 steps a day” doesn't tell you what to do right now.</p><p class="yes">“11:00 hour goal 552, about 2 min to go” tells you exactly.</p>
+<p class="no">You sit for hours, and nobody says a thing.</p><p class="yes">An officer shows up on your wrist until you reach this hour's target.</p>
+<p class="no">Walking extra just makes a number go up.</p><p class="yes">Walk extra, and the next hour's target drops on the spot.</p>
+<p class="no">You cram your steps in late at night.</p><p class="yes">Finish your goal and you're free to go. Rest easy tonight.</p>
+</div>
+</div></section>
+
+<section><div class="in two">
+<div>
+<h2>8,000 steps is a lot.<br>552 is doable.</h2>
+<p>Walk Police divides the steps you have left by the hours you have left. That's your target for this hour. It's a reason to get up for a moment now, instead of cramming in a long walk at night. It also estimates how many minutes you need, based on your usual walking pace.</p>
+<figure class="voice"><blockquote>“It's only about 500 steps, so I feel like just getting it done.”</blockquote><figcaption>The developer, who uses it every day (translated from Japanese)</figcaption></figure>
+</div>
+<div class="watch"><img src="images/plan_h.png" alt="Goal for the 11:00 hour: 552. Steps left: 104. Time to finish: 2 min."></div>
+</div></section>
+
+<section class="g"><div class="in two">
+<div>
+<h2>Walk more now,<br>owe less later.</h2>
+<p>Your target is recalculated every hour. Walk extra now and the targets for the following hours go down. Once you reach this hour's target, the chart and the second page show the next hour's target, and it drops as you keep walking. Move the slider to try it.</p>
+<figure class="voice"><blockquote>“It's fun to watch the target drop each time.”</blockquote><figcaption>The developer, who uses it every day (translated from Japanese)</figcaption></figure>
+</div>
+<div class="try">
+<label for="walk">Steps walked from 11:00 to 12:00: <b id="w">552</b></label>
+<input id="walk" type="range" min="0" max="1500" step="1" value="552">
+<div class="out"><div>Target for the 12:00 hour<span class="num"><span id="t">552</span></span><span id="d">Right on target. The next hour stays the same.</span></div><img id="o" src="../images/female-happy.png" alt=""></div>
+<small>Example: a goal of 8,000 steps between 8:00 and 21:00, with 2,480 steps walked by 11:00. The target for the 11:00 hour is 552.</small>
+</div>
+</div></section>
+
+<section><div class="in">
+<h2>Slack off, and they show up.</h2>
+<p class="after">You get a reminder every 10 minutes until you reach this hour's target. You can choose from 1 to 12 per hour. Once you do, they leave you alone until the next hour. Choose one of three officers, or switch to plain messages with no character.</p>
+<div class="cast">
+<div class="m"><h3>Man</h3><p class="say">“Stand. Walk. That's all.”</p><img src="../images/male-furious.png" alt="A furious male officer"></div>
+<div class="f"><h3>Woman</h3><p class="say">“Get up and walk. I'm watching.”</p><img src="../images/female-angry.png" alt="An angry female officer"></div>
+<div class="v"><h3>Veteran</h3><p class="say">“Still sitting? Get up and walk!”</p><img src="../images/veteran-furious.png" alt="A furious veteran officer"></div>
+</div>
+</div></section>
+
+<section class="y"><div class="in two">
+<div class="watch"><img src="images/celebrate.png" alt="A smiling officer saying: You're free. Rest well tonight."></div>
+<div>
+<h2>Hit your goal, and you're free to go.</h2>
+<p>Reach your daily goal and that strict officer finally praises you. The words change from day to day.</p>
+</div>
+</div></section>
+
+<section><div class="in two">
+<div>
+<h2>Check your watch face.<br>No need to open the app.</h2>
+<p>Put today's steps and this hour's target on your watch face. The target updates when the hour changes.</p>
+</div>
+<div class="face"><img src="images/widget.png" alt="Watch face display: 2,928 of 8,000 steps, 11:00 goal 552"></div>
+</div>
+<div class="in">
+<ul class="list">
+<li><h3>Tap to see the steps</h3><p>Tap anywhere on the chart to see the steps for that hour. Turn the Digital Crown to move to the next one.</p></li>
+<li><h3>See where a number comes from</h3><p>Tap a row, such as your target or steps left, to see what it means and how it's calculated.</p></li>
+<li><h3>Too noisy? Turn it down</h3><p>There are five kinds of notification. Turn each one on or off, with or without sound and haptics. You can also change how often regular updates and reminders arrive, and during which hours.</p></li>
+<li><h3>Your steps stay with you</h3><p>The app only reads your steps and active calories from Health. It writes nothing there and sends nothing to outside servers.</p></li>
+</ul>
+</div></section>
+
+<section class="top end"><div class="in"><h2>It's quick to learn.</h2><a class="btn" href="guide.html">See how it works</a></div></section>
+</main>
+<footer><div class="in">Walk Police</div></footer>
+<script>
+const $=id=>document.getElementById(id),f=n=>n.toLocaleString('en-US');
+$('walk').addEventListener('input',e=>{
+  const x=+e.target.value,t=Math.ceil((8000-2480-x)/9),d=t-552,s=n=>n+(n===1?' step':' steps');
+  $('w').textContent=f(x);$('t').textContent=f(t);
+  $('d').textContent=d<0?`${s(-d)} fewer`:d>0?`${s(d)} more`:'Right on target. The next hour stays the same.';
+  $('o').src=`../images/female-${x>=1000?'delighted':x>=552?'happy':x>=250?'angry':'furious'}.png`;
+});
+</script>
+</body>
+</html>

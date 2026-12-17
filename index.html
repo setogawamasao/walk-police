@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walk Police｜1時間ごとに歩かせるApple Watchアプリ</title>
+<meta name="description" content="1日の目標歩数を1時間ごとの目標に分け、足りなければ警官が催促するApple Watchアプリ。">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+<header class="in bar"><a class="name" href="index.html"><img src="images/icon.png" alt="">Walk Police</a><a href="guide.html">使い方</a></header>
+<div class="in hero">
+<div>
+<h1>立て。<br>歩け。<br>あと2分だ。</h1>
+<p>Walk Policeは、1日の目標歩数を1時間ごとの目標に分けるApple Watchアプリです。足りなければ、警官が手首に催促に来ます。</p>
+<!-- 公開したら、下のボタンの前に App Store へのリンクを入れ、「公開準備中」を消す -->
+<a class="btn" href="guide.html">使い方を見る</a>
+<span class="soon">App Storeでの公開を準備中です。watchOS 10以降</span>
+</div>
+<div class="who"><img src="images/male-angry.png" alt="こちらをにらむ男性の警官"></div>
+</div>
+</div>
+<div class="tape" aria-hidden="true"><span>KEEP WALKING</span><span>歩行促進区域</span><span>KEEP WALKING</span><span>着席注意</span><span>KEEP WALKING</span><span>歩行促進区域</span><span>KEEP WALKING</span><span>着席注意</span><span>KEEP WALKING</span><span>歩行促進区域</span><span>KEEP WALKING</span><span>着席注意</span></div>
+
+<main>
+<section class="vsec"><div class="in">
+<h2>あるとき、ないとき。</h2>
+<p class="after">同じ1日でも、こう変わります。</p>
+<div class="vs">
+<h3 class="no">アプリがないとき</h3><h3 class="yes">アプリがあるとき</h3>
+<p class="no">気づいたら夕方。歩数がぜんぜん足りない。</p><p class="yes">1時間ごとの目標があるので、昼のうちに少しずつ歩ける。</p>
+<p class="no">「1日8,000歩」と言われても、いま何歩歩けばいいかわからない。</p><p class="yes">「11時台の目標552歩、あと約2分」と、いまやることがわかる。</p>
+<p class="no">座りっぱなしでも、誰も何も言わない。</p><p class="yes">その時間の目標に届くまで、警官が手首に催促に来る。</p>
+<p class="no">多めに歩いても、数字が増えるだけ。</p><p class="yes">多く歩くほど、次の時間の目標がその場で減っていく。</p>
+<p class="no">夜にまとめて歩いて、なんとか帳尻を合わせる。</p><p class="yes">歩ききったら釈放。夜はゆっくり休める。</p>
+</div>
+</div></section>
+
+<section><div class="in two">
+<div>
+<h2>8,000歩は遠い。<br>552歩なら、行ける。</h2>
+<p>1日の残り歩数を、残りの時間で割って「この1時間の目標」にします。夜になってまとめて歩く前に、いま少しだけ立つきっかけになります。ふだんの歩く速さから、あと何分で終わりそうかも出します。</p>
+<figure class="voice"><blockquote>「500歩くらいならやってしまおうと言う気になる」</blockquote><figcaption>毎日使っている開発者の感想</figcaption></figure>
+</div>
+<div class="watch"><img src="images/plan_h.png" alt="11時台の目標552歩、残り歩数104歩、予想終了時間約2分の画面"></div>
+</div></section>
+
+<section class="g"><div class="in two">
+<div>
+<h2>多く歩けば、<br>次の目標が減る。</h2>
+<p>目標は1時間ごとに計算し直します。いま多めに歩くと、次の時間からの目標が下がります。その時間の目標に届くと、グラフと2ページ目に次の時間台の目標が出て、歩き続けるほどその場で減っていきます。つまみを動かして試してください。</p>
+<figure class="voice"><blockquote>「目標値が毎回減っていく楽しみがある」</blockquote><figcaption>毎日使っている開発者の感想</figcaption></figure>
+</div>
+<div class="try">
+<label for="walk">11時台に歩いた歩数：<b id="w">552</b>歩</label>
+<input id="walk" type="range" min="0" max="1500" step="1" value="552">
+<div class="out"><div>12時台の目標<span class="num"><span id="t">552</span>歩</span><span id="d">目標どおり。次も同じです</span></div><img id="o" src="images/female-happy.png" alt=""></div>
+<small>1日8,000歩、8時〜21時に歩く設定で、11時までに2,480歩歩いていた場合。11時台の目標は552歩です。</small>
+</div>
+</div></section>
+
+<section><div class="in">
+<h2>サボると、来る。</h2>
+<p class="after">その1時間の目標に届くまで、10分おきに催促します。回数は1時間に1〜12回で変えられます。届いたら、その時間はもう来ません。担当は3人から選べます。普通の案内文だけにもできます。</p>
+<div class="cast">
+<div class="m"><h3>男性</h3><p class="say">「立て。歩け。以上だ。」</p><img src="images/male-furious.png" alt="激怒する男性の警官"></div>
+<div class="f"><h3>女性</h3><p class="say">「立って歩きなさい。見ていますよ。」</p><img src="images/female-angry.png" alt="怒る女性の警官"></div>
+<div class="v"><h3>ベテラン</h3><p class="say">「いつまで座っとる。立って歩け！」</p><img src="images/veteran-furious.png" alt="激怒するベテランの警官"></div>
+</div>
+</div></section>
+
+<section class="y"><div class="in two">
+<div class="watch"><img src="images/celebrate.png" alt="笑顔の警官が「釈放です。今夜はゆっくり休みなさい。」とほめる達成画面"></div>
+<div>
+<h2>歩ききったら、釈放。</h2>
+<p>1日の目標に届くと、あの厳しい警官がほめてくれます。ほめ言葉は日替わりです。</p>
+</div>
+</div></section>
+
+<section><div class="in two">
+<div>
+<h2>アプリを開かず、<br>文字盤でわかる。</h2>
+<p>今日の歩数と、いまの1時間の目標を文字盤に置けます。目標は、時間が変わるたびに切り替わります。</p>
+</div>
+<div class="face"><img src="images/widget.png" alt="文字盤の表示。2,928歩、11時台の目標552歩"></div>
+</div>
+<div class="in">
+<ul class="list">
+<li><h3>触れば、何歩かわかる</h3><p>グラフのどこをタップしても、その時間の歩数が出ます。クラウンで隣の時間へ動かせます。</p></li>
+<li><h3>数字の理由がわかる</h3><p>目標や残りの行をタップすると、意味と計算式を表示します。</p></li>
+<li><h3>うるさければ、減らせる</h3><p>通知は5種類。種類ごとにオン・オフ、音と振動を選べます。定時の通知の間隔、催促の1時間の回数、送る時間帯も変えられます。</p></li>
+<li><h3>歩数は外に送らない</h3><p>ヘルスケアの歩数と消費カロリーを読むだけです。書き込みも、外部のサーバーへの送信もしません。</p></li>
+</ul>
+</div></section>
+
+<section class="top end"><div class="in"><h2>使い方は、すぐ覚えられます。</h2><a class="btn" href="guide.html">使い方を見る</a></div></section>
+</main>
+<footer><div class="in">Walk Police（ウォークポリス）</div></footer>
+<script>
+const $=id=>document.getElementById(id),f=n=>n.toLocaleString('ja-JP');
+$('walk').addEventListener('input',e=>{
+  const x=+e.target.value,t=Math.ceil((8000-2480-x)/9),d=t-552;
+  $('w').textContent=f(x);$('t').textContent=f(t);
+  $('d').textContent=d<0?`${-d}歩、減りました`:d>0?`${d}歩、増えました`:'目標どおり。次も同じです';
+  $('o').src='images/female-'+(x>=1000?'delighted':x>=552?'happy':x>=250?'angry':'furious')+'.png';
+});
+</script>
+</body>
+</html>

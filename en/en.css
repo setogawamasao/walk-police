@@ -1,0 +1,5 @@
+/* 英語版だけの調整 */
+body{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.65;font-feature-settings:normal}
+.hero h1{font-size:clamp(36px,5.8vw,62px)}
+.voice blockquote{line-height:1.45}
+@media(max-width:800px){tbody th{min-width:0}}

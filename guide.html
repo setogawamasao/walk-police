@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walk Policeの使い方</title>
+<meta name="description" content="Walk Policeの始め方、グラフの見方、通知と文字盤の設定。">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ghead">
+<header class="in bar"><a class="name" href="index.html"><img src="images/icon.png" alt="">Walk Police</a><a href="index.html">トップ</a></header>
+<div class="in"><h1>使い方</h1><p>最初に目標と時間帯を決めれば、あとは手首の催促に従って歩くだけです。画面の例は、1日8,000歩、8時〜21時の設定です。</p></div>
+</div>
+<div class="in guide">
+<nav aria-label="目次"><a href="#start">始め方</a><a href="#graph">グラフ</a><a href="#mode">毎時と累計</a><a href="#plan">目標と残り</a><a href="#report">レポート</a><a href="#notice">通知</a><a href="#face">文字盤</a><a href="#help">困ったとき</a></nav>
+<main>
+<section id="start"><h2>始め方</h2>
+<ol>
+<li>アプリを開き、ヘルスケア、モーション、通知の許可を求められたら許可します。歩数を数えて催促するために使います。</li>
+<li>左上の歯車を押し、「1日の目標」と「歩く時間帯」を決めます。</li>
+<li>「担当の警官」で、催促に来る人を選びます。</li>
+<li>文字盤に表示を追加します。やり方は<a href="#face">文字盤</a>にあります。</li>
+</ol>
+<div class="shots"><figure><div class="watch"><img src="images/settings.png" alt="設定画面。1日の目標8,000歩"></div><figcaption>＋と−で、500歩ずつ変わります</figcaption></figure></div>
+<p>アプリは縦に3ページあります。上下のスワイプかクラウンで、グラフ、目標と残り、レポートの順に移ります。</p>
+</section>
+
+<section id="graph"><h2>グラフ</h2>
+<div class="shots">
+<figure><div class="watch"><img src="images/hourly.png" alt="毎時のグラフ"></div><figcaption>白い線が、その時間の目標です</figcaption></figure>
+<figure><div class="watch"><img src="images/pick.png" alt="10時台128歩、予定514歩、-386歩の吹き出しが出たグラフ"></div><figcaption>タップすると、実績と予定、その差が出ます</figcaption></figure>
+</div>
+<div class="tw"><table><thead><tr><th>棒の色</th><th>意味</th></tr></thead><tbody>
+<tr><th>緑</th><td>目標に届いた時間</td></tr><tr><th>水色</th><td>いまの時間。まだ目標に届いていない</td></tr><tr><th>オレンジ</th><td>目標に届かなかった時間</td></tr>
+<tr><th>灰色</th><td>歩く時間帯の外で歩いた分</td></tr>
+</tbody></table></div>
+<p>横軸は、設定した歩く時間帯です。開始前に歩くと左端に「前」、終了後に歩くと右端に「後」の棒が1本ずつ増えます。タップすると「開始前 2歩」のように出ます。1日の合計にも入ります。</p>
+<h3>届かなかった時間を振り返る</h3>
+<p>棒を選ぶと、白い吹き出しにその時間の歩数、予定、差が出ます。マイナスなら、予定に届かなかった歩数です。</p>
+<ol>
+<li>グラフのどこでもタップすると、近い時間が選ばれます。棒を正確に狙わなくても大丈夫です。</li>
+<li>クラウンを回すと、隣の時間へ動きます。</li>
+<li>もう一度タップするか、8秒待つと元に戻ります。</li>
+</ol>
+</section>
+
+<section id="mode"><h2>毎時と累計</h2>
+<p>右上のボタンで切り替えます。1ページ目と2ページ目で共通です。</p>
+<div class="tw"><table><thead><tr><th>表示</th><th>見えるもの</th><th>目標</th></tr></thead><tbody>
+<tr><th>毎時</th><td>いまの1時間の歩数</td><td>残りの歩数を、残りの時間で割った数。時間が変わるたびに計算し直す</td></tr>
+<tr><th>累計</th><td>今日の合計の歩数</td><td>計画どおりなら、この時間の終わりまでに歩いている合計</td></tr>
+</tbody></table></div>
+<p>いま何歩歩けばいいかを知りたいときは毎時、1日のペースを見たいときは累計が向いています。</p>
+</section>
+
+<section id="plan"><h2>目標と残り</h2>
+<div class="shots">
+<figure><div class="watch"><img src="images/plan_h.png" alt="毎時。11時台の目標552歩、残り104歩、約2分"></div><figcaption>毎時。あと104歩、約2分です</figcaption></figure>
+<figure><div class="watch"><img src="images/beat.png" alt="11時台の目標552歩、12時台の目標545歩、目標突破プラス71歩"></div><figcaption>目標を超えると「目標突破」に変わり、次の時間台の目標も出ます</figcaption></figure>
+<figure><div class="watch"><img src="images/plan_t.png" alt="累計。11時台の目標2,462歩"></div><figcaption>累計。1日の残りと、計画との差が見えます</figcaption></figure>
+<figure><div class="watch"><img src="images/explain.png" alt="予想終了時間の意味と計算式"></div><figcaption>行をタップすると、意味と計算式が出ます</figcaption></figure>
+</div>
+<p>「予想終了時間」は、この7日間に歩いていたときの速さで計算します。記録が少ないうちは、1分100歩で計算します。</p>
+<p>その時間の目標に届くと、すぐ下に次の時間台の目標が出ます。歩き続けるほど、その数字が減っていきます。最後の1時間には出ません。</p>
+<p>累計の「11時台の目標」は、11時台だけの歩数ではありません。12時までに歩いている1日の合計です。</p>
+</section>
+
+<section id="report"><h2>レポート</h2>
+<div class="shots"><figure><div class="watch"><img src="images/report.png" alt="今日のレポート。117kcal、バナナ約1.5本分"></div><figcaption>歩数、達成率、警官のひとこと</figcaption></figure></div>
+<p>今日の消費カロリーを、バナナやラーメンなどの食べ物に置き換えて表示します。食べ物のカロリーは目安です。</p>
+</section>
+
+<section id="notice"><h2>通知</h2>
+<div class="shots">
+<figure><div class="watch"><img src="images/notice.png" alt="催促の通知。見出しは「あと104歩・約2分」"></div><figcaption>催促。残りの歩数と時間が先に出ます</figcaption></figure>
+<figure><div class="watch"><img src="images/nlist.png" alt="通知ごとの設定の一覧"></div><figcaption>種類ごとに変えられます</figcaption></figure>
+</div>
+<div class="tw"><table><thead><tr><th>種類</th><th>届くとき（最初の設定）</th></tr></thead><tbody>
+<tr><th>定時の通知</th><td>歩く時間帯の間、1時間ごと</td></tr>
+<tr><th>催促</th><td>その1時間の目標に届くまで、10分おき（1時間に6回。0分の1回は定時の通知）</td></tr>
+<tr><th>1時間の目標達成</th><td>その1時間の目標に届いたとき</td></tr>
+<tr><th>1日の目標達成</th><td>1日の目標に届いたとき、1日1回</td></tr>
+<tr><th>レポート</th><td>歩く時間帯が終わる時刻</td></tr>
+</tbody></table></div>
+<p>1日の目標に届いたら、定時の通知と催促はその日はもう来ません。</p>
+<h3>回数や時間を変える</h3>
+<p>設定の「通知ごとの設定」で種類を選びます。オン・オフ、音と振動のほか、定時の通知は間隔、催促は1時間の通知回数（1〜12回）を変えられます。どちらも送る時間帯を選べます。レポートは時刻を変えられます。</p>
+<p>「テスト通知」を押すと、5秒後に見本が届きます。「いつ届く？」では、いまの設定で届く時刻を確かめられます。</p>
+</section>
+
+<section id="face"><h2>文字盤</h2>
+<div class="shots"><figure style="width:280px"><div class="face"><img src="images/widget.png" alt="長方形の文字盤の表示"></div><figcaption>長方形の表示。しばらく歩いていないと、ひとこと付きます</figcaption></figure>
+<figure style="width:280px"><div class="face"><img src="images/modes.png" alt="上が毎時、下が累計の長方形の表示"></div><figcaption>上が「毎時」、下が「累計」</figcaption></figure></div>
+<ol>
+<li>文字盤を長押しして「編集」を押します。</li>
+<li>左へスワイプして「コンプリケーション」の画面にします。</li>
+<li>置きたい場所をタップし、一覧から「Walk Police」を選びます。</li>
+</ol>
+<p>長方形は「毎時」と「累計」から選べます。「毎時」は、いまの1時間の歩数と、目標まであと何分かを出します。「累計」は、今日の合計の歩数を出します。</p>
+<p>「累計」、角、1行の表示では、いまの1時間の目標も出ます。丸い表示は、今日の歩数と進み具合だけです。</p>
+</section>
+
+<section id="help"><h2>困ったとき</h2>
+<h3>歩いたのに催促が来た</h3>
+<p>Apple Watchの都合で、歩数の確認が遅れることがあります。アプリを開くと、すぐ最新になります。</p>
+<h3>通知が来ない</h3>
+<p>設定の「通知する」と「通知ごとの設定」がオンか確かめてください。オンなのに来ないときは、Apple Watchの「設定」の「通知」で、Walk Policeの通知が許可されているか確かめます。</p>
+<h3>歩数が0のまま</h3>
+<p>ヘルスケアで、Walk Policeに歩数の読み取りを許可しているか確かめてください。</p>
+<h3>通知が多い</h3>
+<p>「催促」の「1時間の通知回数」を2回にするか、オフにしてください。定時の通知だけでも使えます。</p>
+</section>
+</main>
+</div>
+<footer><div class="in">Walk Police（ウォークポリス）</div></footer>
+</body>
+</html>
