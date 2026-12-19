@@ -4,17 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Walk Policeの使い方</title>
+<meta name="claude:search" content="Walk Policeの使い方ページ。始め方、グラフ、毎時と累計、目標と残り、レポート、通知、文字盤、困ったときを、Apple Watchの実際の画面と表で説明している。操作ガイド、ヘルプ。">
 <meta name="description" content="Walk Policeの始め方、グラフの見方、通知と文字盤の設定。">
 <link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="244 196 536 652"><path d="M512 196 C604 248 694 260 780 260 L780 520 C780 684 664 786 512 848 C360 786 244 684 244 520 L244 260 C330 260 420 248 512 196 Z" fill="#FFC928"/><g transform="translate(512 530) rotate(-12) scale(1.32)"><path fill="#0E1C3D" d="M4,-132 C46,-132 62,-96 60,-56 C58,-22 44,2 38,22 C34,40 42,62 40,92 C38,120 20,134 -2,134 C-24,134 -40,118 -40,90 C-40,62 -30,40 -34,22 C-42,0 -58,-22 -58,-58 C-58,-100 -36,-132 4,-132 Z"/><rect x="-80" y="26" width="160" height="16" transform="rotate(-8)" fill="#FFC928"/></g></symbol>
+</defs></svg>
+<header><div class="in">
+<a class="brand" href="index.html"><svg><use href="#logo"/></svg>Walk Police</a>
+<nav><a class="keep" href="guide.html">使い方</a><a class="keep" href="en/index.html">EN</a></nav>
+</div></header>
 <div class="ghead">
-<header class="in bar"><a class="name" href="index.html"><img src="images/icon.png" alt="">Walk Police</a><a href="index.html">トップ</a></header>
 <div class="in"><h1>使い方</h1><p>最初に目標と時間帯を決めれば、あとは手首の催促に従って歩くだけです。画面の例は、1日8,000歩、8時〜21時の設定です。</p></div>
 </div>
 <div class="in guide">
-<nav aria-label="目次"><a href="#start">始め方</a><a href="#graph">グラフ</a><a href="#mode">毎時と累計</a><a href="#plan">目標と残り</a><a href="#report">レポート</a><a href="#notice">通知</a><a href="#face">文字盤</a><a href="#help">困ったとき</a></nav>
+<nav class="toc" aria-label="目次"><a href="#start">始め方</a><a href="#graph">グラフ</a><a href="#mode">毎時と累計</a><a href="#plan">目標と残り</a><a href="#report">レポート</a><a href="#notice">通知</a><a href="#face">文字盤</a><a href="#help">困ったとき</a></nav>
 <main>
 <section id="start"><h2>始め方</h2>
 <ol>
@@ -23,14 +32,14 @@
 <li>「担当の警官」で、催促に来る人を選びます。</li>
 <li>文字盤に表示を追加します。やり方は<a href="#face">文字盤</a>にあります。</li>
 </ol>
-<div class="shots"><figure><div class="watch"><img src="images/settings.png" alt="設定画面。1日の目標8,000歩"></div><figcaption>＋と−で、500歩ずつ変わります</figcaption></figure></div>
+<div class="shots"><figure><div class="device"><img src="images/settings.png" alt="設定画面。1日の目標8,000歩"></div><figcaption>＋と−で、500歩ずつ変わります</figcaption></figure></div>
 <p>アプリは縦に3ページあります。上下のスワイプかクラウンで、グラフ、目標と残り、レポートの順に移ります。</p>
 </section>
 
 <section id="graph"><h2>グラフ</h2>
 <div class="shots">
-<figure><div class="watch"><img src="images/hourly.png" alt="毎時のグラフ"></div><figcaption>白い線が、その時間の目標です</figcaption></figure>
-<figure><div class="watch"><img src="images/pick.png" alt="10時台128歩、予定514歩、-386歩の吹き出しが出たグラフ"></div><figcaption>タップすると、実績と予定、その差が出ます</figcaption></figure>
+<figure><div class="device"><img src="images/hourly.png" alt="毎時のグラフ"></div><figcaption>白い線が、その時間の目標です</figcaption></figure>
+<figure><div class="device"><img src="images/pick.png" alt="10時台128歩、予定514歩、-386歩の吹き出しが出たグラフ"></div><figcaption>タップすると、実績と予定、その差が出ます</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>棒の色</th><th>意味</th></tr></thead><tbody>
 <tr><th>緑</th><td>目標に届いた時間</td></tr><tr><th>水色</th><td>いまの時間。まだ目標に届いていない</td></tr><tr><th>オレンジ</th><td>目標に届かなかった時間</td></tr>
@@ -57,10 +66,10 @@
 
 <section id="plan"><h2>目標と残り</h2>
 <div class="shots">
-<figure><div class="watch"><img src="images/plan_h.png" alt="毎時。11時台の目標552歩、残り104歩、約2分"></div><figcaption>毎時。あと104歩、約2分です</figcaption></figure>
-<figure><div class="watch"><img src="images/beat.png" alt="11時台の目標552歩、12時台の目標545歩、目標突破プラス71歩"></div><figcaption>目標を超えると「目標突破」に変わり、次の時間台の目標も出ます</figcaption></figure>
-<figure><div class="watch"><img src="images/plan_t.png" alt="累計。11時台の目標2,462歩"></div><figcaption>累計。1日の残りと、計画との差が見えます</figcaption></figure>
-<figure><div class="watch"><img src="images/explain.png" alt="予想終了時間の意味と計算式"></div><figcaption>行をタップすると、意味と計算式が出ます</figcaption></figure>
+<figure><div class="device"><img src="images/plan_h.png" alt="毎時。11時台の目標552歩、残り104歩、約2分"></div><figcaption>毎時。あと104歩、約2分です</figcaption></figure>
+<figure><div class="device"><img src="images/beat.png" alt="11時台の目標552歩、12時台の目標545歩、目標突破プラス71歩"></div><figcaption>目標を超えると「目標突破」に変わり、次の時間台の目標も出ます</figcaption></figure>
+<figure><div class="device"><img src="images/plan_t.png" alt="累計。11時台の目標2,462歩"></div><figcaption>累計。1日の残りと、計画との差が見えます</figcaption></figure>
+<figure><div class="device"><img src="images/explain.png" alt="予想終了時間の意味と計算式"></div><figcaption>行をタップすると、意味と計算式が出ます</figcaption></figure>
 </div>
 <p>「予想終了時間」は、この7日間に歩いていたときの速さで計算します。記録が少ないうちは、1分100歩で計算します。</p>
 <p>その時間の目標に届くと、すぐ下に次の時間台の目標が出ます。歩き続けるほど、その数字が減っていきます。最後の1時間には出ません。</p>
@@ -68,14 +77,14 @@
 </section>
 
 <section id="report"><h2>レポート</h2>
-<div class="shots"><figure><div class="watch"><img src="images/report.png" alt="今日のレポート。117kcal、バナナ約1.5本分"></div><figcaption>歩数、達成率、警官のひとこと</figcaption></figure></div>
+<div class="shots"><figure><div class="device"><img src="images/report.png" alt="今日のレポート。117kcal、バナナ約1.5本分"></div><figcaption>歩数、達成率、警官のひとこと</figcaption></figure></div>
 <p>今日の消費カロリーを、バナナやラーメンなどの食べ物に置き換えて表示します。食べ物のカロリーは目安です。</p>
 </section>
 
 <section id="notice"><h2>通知</h2>
 <div class="shots">
-<figure><div class="watch"><img src="images/notice.png" alt="催促の通知。見出しは「あと104歩・約2分」"></div><figcaption>催促。残りの歩数と時間が先に出ます</figcaption></figure>
-<figure><div class="watch"><img src="images/nlist.png" alt="通知ごとの設定の一覧"></div><figcaption>種類ごとに変えられます</figcaption></figure>
+<figure><div class="device"><img src="images/notice.png" alt="催促の通知。見出しは「あと104歩・約2分」"></div><figcaption>催促。残りの歩数と時間が先に出ます</figcaption></figure>
+<figure><div class="device"><img src="images/nlist.png" alt="通知ごとの設定の一覧"></div><figcaption>種類ごとに変えられます</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>種類</th><th>届くとき（最初の設定）</th></tr></thead><tbody>
 <tr><th>定時の通知</th><td>歩く時間帯の間、1時間ごと</td></tr>
@@ -91,8 +100,8 @@
 </section>
 
 <section id="face"><h2>文字盤</h2>
-<div class="shots"><figure style="width:280px"><div class="face"><img src="images/widget.png" alt="長方形の文字盤の表示"></div><figcaption>長方形の表示。しばらく歩いていないと、ひとこと付きます</figcaption></figure>
-<figure style="width:280px"><div class="face"><img src="images/modes.png" alt="上が毎時、下が累計の長方形の表示"></div><figcaption>上が「毎時」、下が「累計」</figcaption></figure></div>
+<div class="shots wide"><figure><div class="face"><img src="images/widget.png" alt="長方形の文字盤の表示"></div><figcaption>長方形の表示。しばらく歩いていないと、ひとこと付きます</figcaption></figure>
+<figure><div class="face"><img src="images/modes.png" alt="上が毎時、下が累計の長方形の表示"></div><figcaption>上が「毎時」、下が「累計」</figcaption></figure></div>
 <ol>
 <li>文字盤を長押しして「編集」を押します。</li>
 <li>左へスワイプして「コンプリケーション」の画面にします。</li>
@@ -114,6 +123,6 @@
 </section>
 </main>
 </div>
-<footer><div class="in">Walk Police（ウォークポリス）</div></footer>
+<footer><div class="in"><span>Walk Police（ウォークポリス）</span><nav><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="en/index.html">English</a></nav></div></footer>
 </body>
 </html>
