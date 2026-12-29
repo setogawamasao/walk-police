@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Walk Policeの使い方</title>
-<meta name="claude:search" content="Walk Policeの使い方ページ。始め方、グラフ、毎時と累計、目標と残り、レポート、通知、文字盤、困ったときを、Apple Watchの実際の画面と表で説明している。操作ガイド、ヘルプ。">
+<meta name="claude:search" content="Walk Policeの使い方ページ。始め方、グラフ、毎時と合計、目標と残り、レポート、通知、文字盤、困ったときを、Apple Watchの実際の画面と表で説明している。操作ガイド、ヘルプ。">
 <meta name="description" content="Walk Policeの始め方、グラフの見方、通知と文字盤の設定。">
 <link rel="icon" href="images/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="style.css?v=20261219">
+<link rel="stylesheet" href="guide.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -17,32 +17,40 @@
 </defs></svg>
 <header><div class="in">
 <a class="brand" href="index.html"><svg><use href="#logo"/></svg>Walk Police</a>
-<nav><a class="keep" href="guide.html">使い方</a><a class="keep" href="en/index.html">EN</a></nav>
+<nav class="gnav"><a href="index.html">TOP</a><a href="guide.html" aria-current="page">使い方</a><a class="en" href="en/index.html">EN</a></nav>
 </div></header>
 <div class="ghead">
-<div class="in"><h1>使い方</h1><p>最初に目標と時間帯を決めれば、あとは手首の催促に従って歩くだけです。画面の例は、1日8,000歩、8時〜21時の設定です。</p></div>
+<div class="in"><h1>使い方</h1><p>最初に目標と時間帯を決めれば、あとは手首の通知に従って歩くだけです。画面の例は、1日8,000歩、8時〜21時の設定です。</p></div>
 </div>
 <div class="in guide">
-<nav class="toc" aria-label="目次"><a href="#start">始め方</a><a href="#graph">グラフ</a><a href="#mode">毎時と累計</a><a href="#plan">目標と残り</a><a href="#report">レポート</a><a href="#notice">通知</a><a href="#face">文字盤</a><a href="#help">困ったとき</a></nav>
+<nav class="toc" aria-label="目次"><a href="#start">始め方</a><a href="#graph">グラフ</a><a href="#mode">毎時と合計</a><a href="#plan">目標と残り</a><a href="#report">レポート</a><a href="#history">履歴とごほうび</a><a href="#notice">通知</a><a href="#police">担当の警官</a><a href="#face">コンプリケーション</a><a href="#iphone">iPhone</a><a href="#count">歩数の数え方</a><a href="#help">困ったとき</a></nav>
 <main>
 <section id="start"><h2>始め方</h2>
 <ol>
 <li>アプリを開き、ヘルスケア、モーション、通知の許可を求められたら許可します。歩数を数えて催促するために使います。</li>
 <li>左上の歯車を押し、「1日の目標」と「歩く時間帯」を決めます。</li>
 <li>「担当の警官」で、催促に来る人を選びます。</li>
-<li>文字盤に表示を追加します。やり方は<a href="#face">文字盤</a>にあります。</li>
+<li>文字盤にコンプリケーションを置きます。やり方は<a href="#face">コンプリケーション</a>にあります。</li>
 </ol>
-<div class="shots"><figure><div class="device"><img src="images/settings.png" alt="設定画面。1日の目標8,000歩"></div><figcaption>＋と−で、500歩ずつ変わります</figcaption></figure></div>
-<p>アプリは縦に3ページあります。上下のスワイプかクラウンで、グラフ、目標と残り、レポートの順に移ります。</p>
+<div class="shots"><figure><div class="device"><img src="images/guide/settings.png" alt="設定画面。1日の目標8,000歩"></div><figcaption>＋と−で、500歩ずつ変わります</figcaption></figure></div>
+<h3>1日の目標の目安は8,000歩</h3>
+<p>Walk Policeの最初の目標は8,000歩です。国の指針や海外の大きな研究でも、このあたりが目安とされています。</p>
+<ul class="ev">
+<li><p class="src">厚生労働省<br><a href="https://kennet.mhlw.go.jp/information/information/exercise/s-00-002">健康づくりのための身体活動・運動ガイド2023（成人版）</a><br><a href="https://kennet.mhlw.go.jp/information/information/exercise/s-00-004.html">同（高齢者版）</a></p><p class="fact">大人は、歩くなどの活動を1日60分以上（<b>約8,000歩以上</b>）。高齢の方は1日40分以上（<b>約6,000歩以上</b>）。あわせて、<b>座りっぱなしの時間を長くしすぎない</b>ことも勧めています。</p></li>
+<li><p class="src">15の研究をまとめた分析<br><a href="https://pubmed.ncbi.nlm.nih.gov/35247352/">Paluch ほか、Lancet Public Health（2022年）</a></p><p class="fact">歩数が多いほど、死亡のリスクは低くなりました。下がり方がゆるやかになるのは、60歳未満で<b>1日約8,000〜10,000歩</b>、60歳以上で<b>約6,000〜8,000歩</b>でした。</p></li>
+<li><p class="src">57の研究をまとめた分析<br><a href="https://pubmed.ncbi.nlm.nih.gov/40713949/">Ding ほか、Lancet Public Health（2025年）</a></p><p class="fact">1日2,000歩の人とくらべて、<b>7,000歩</b>の人は死亡のリスクが<b>47%低い</b>という結果でした。</p></li>
+</ul>
+<p class="fine">研究は歩数と健康の関係を調べたもので、歩けば必ず病気を防げるという意味ではありません。持病のある方や、運動を止められている方は、医師に相談してください。</p>
+<p>アプリは縦に4ページあります。上下のスワイプかクラウンで、グラフ、目標と残り、レポート、日ごとの履歴の順に移ります。</p>
 </section>
 
 <section id="graph"><h2>グラフ</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/hourly.png" alt="毎時のグラフ"></div><figcaption>白い線が、その時間の目標です</figcaption></figure>
-<figure><div class="device"><img src="images/pick.png" alt="10時台128歩、予定514歩、-386歩の吹き出しが出たグラフ"></div><figcaption>タップすると、実績と予定、その差が出ます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/hourly.png" alt="毎時のグラフ"></div><figcaption>白い線が、その時間の目標です</figcaption></figure>
+<figure><div class="device"><img src="images/guide/pick.png" alt="10時台128歩、予定514歩、-386歩の吹き出しが出たグラフ"></div><figcaption>タップすると、実績と予定、その差が出ます</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>棒の色</th><th>意味</th></tr></thead><tbody>
-<tr><th>緑</th><td>目標に届いた時間</td></tr><tr><th>水色</th><td>いまの時間。まだ目標に届いていない</td></tr><tr><th>オレンジ</th><td>目標に届かなかった時間</td></tr>
+<tr><th>緑</th><td>目標に届いた時間</td></tr><tr><th>オレンジ</th><td>目標に届いていない時間</td></tr><tr><th>赤</th><td>いまの時間がもうすぐ終わるのに、まだ届いていない（毎時は残り5分、合計は歩く時間の終わり30分前から）</td></tr>
 <tr><th>灰色</th><td>歩く時間帯の外で歩いた分</td></tr>
 </tbody></table></div>
 <p>横軸は、設定した歩く時間帯です。開始前に歩くと左端に「前」、終了後に歩くと右端に「後」の棒が1本ずつ増えます。タップすると「開始前 2歩」のように出ます。1日の合計にも入ります。</p>
@@ -55,71 +63,139 @@
 </ol>
 </section>
 
-<section id="mode"><h2>毎時と累計</h2>
+<section id="mode"><h2>毎時と合計</h2>
 <p>右上のボタンで切り替えます。1ページ目と2ページ目で共通です。</p>
 <div class="tw"><table><thead><tr><th>表示</th><th>見えるもの</th><th>目標</th></tr></thead><tbody>
 <tr><th>毎時</th><td>いまの1時間の歩数</td><td>残りの歩数を、残りの時間で割った数。時間が変わるたびに計算し直す</td></tr>
-<tr><th>累計</th><td>今日の合計の歩数</td><td>計画どおりなら、この時間の終わりまでに歩いている合計</td></tr>
+<tr><th>合計</th><td>今日の合計の歩数</td><td>計画どおりなら、この時間の終わりまでに歩いている合計</td></tr>
 </tbody></table></div>
-<p>いま何歩歩けばいいかを知りたいときは毎時、1日のペースを見たいときは累計が向いています。</p>
+<p>いま何歩歩けばいいかを知りたいときは毎時、1日のペースを見たいときは合計が向いています。</p>
 </section>
 
 <section id="plan"><h2>目標と残り</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/plan_h.png" alt="毎時。11時台の目標552歩、残り104歩、約2分"></div><figcaption>毎時。あと104歩、約2分です</figcaption></figure>
-<figure><div class="device"><img src="images/beat.png" alt="11時台の目標552歩、12時台の目標545歩、目標突破プラス71歩"></div><figcaption>目標を超えると「目標突破」に変わり、次の時間台の目標も出ます</figcaption></figure>
-<figure><div class="device"><img src="images/plan_t.png" alt="累計。11時台の目標2,462歩"></div><figcaption>累計。1日の残りと、計画との差が見えます</figcaption></figure>
-<figure><div class="device"><img src="images/explain.png" alt="予想終了時間の意味と計算式"></div><figcaption>行をタップすると、意味と計算式が出ます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/plan_h.png" alt="毎時。11時台の目標552歩、残り104歩、約2分"></div><figcaption>毎時。あと104歩、約2分です</figcaption></figure>
+<figure><div class="device"><img src="images/guide/beat.png" alt="11時台の目標552歩、12時台の目標545歩、目標突破プラス71歩"></div><figcaption>目標を超えると「目標突破」に変わり、次の時間台の目標も出ます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/plan_t.png" alt="合計。11時台の目標2,462歩"></div><figcaption>合計。1日の残りと、計画との差が見えます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/explain.png" alt="予想終了時間の意味と計算式"></div><figcaption>行をタップすると、意味と計算式が出ます</figcaption></figure>
 </div>
 <p>「予想終了時間」は、この7日間に歩いていたときの速さで計算します。記録が少ないうちは、1分100歩で計算します。</p>
 <p>その時間の目標に届くと、すぐ下に次の時間台の目標が出ます。歩き続けるほど、その数字が減っていきます。最後の1時間には出ません。</p>
-<p>累計の「11時台の目標」は、11時台だけの歩数ではありません。12時までに歩いている1日の合計です。</p>
+<p>合計の「11時台の目標」は、11時台だけの歩数ではありません。12時までに歩いている1日の合計です。</p>
 </section>
 
 <section id="report"><h2>レポート</h2>
-<div class="shots"><figure><div class="device"><img src="images/report.png" alt="今日のレポート。117kcal、バナナ約1.5本分"></div><figcaption>歩数、達成率、警官のひとこと</figcaption></figure></div>
+<div class="shots"><figure><div class="device"><img src="images/guide/report.png" alt="今日のレポート。117kcal、バナナ約1.5本分"></div><figcaption>歩数、達成率、警官のひとこと</figcaption></figure></div>
 <p>今日の消費カロリーを、バナナやラーメンなどの食べ物に置き換えて表示します。食べ物のカロリーは目安です。</p>
+</section>
+
+<section id="history"><h2>履歴とごほうび</h2>
+<div class="shots">
+<figure><div class="device"><img src="images/guide/history.png" alt="日ごとの履歴。8日で達成5日、連続2日達成中"></div><figcaption>4ページ目。日ごとの歩数と、目標に届いたか</figcaption></figure>
+<figure><div class="device"><img src="images/guide/celebrate.png" alt="ごほうび解放。7日連続達成で新しい服「サンタ」"></div><figcaption>続けて達成すると、警官の新しい服が開きます</figcaption></figure>
+</div>
+<p>目標に届いた日は緑のチェック、届かなかった日は目標の何%だったかが出ます。行を押すと、その日の1時間ごとのグラフを見られます。</p>
+<p>1日の目標を続けて達成すると、3日・7日・14日・30日・60日・100日で、担当の警官の服の絵が1枚ずつ開きます。一度開いた絵は、連続が途切れても消えません。一覧は履歴の上の「ごほうび」から開きます。</p>
 </section>
 
 <section id="notice"><h2>通知</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/notice.png" alt="催促の通知。見出しは「あと104歩・約2分」"></div><figcaption>催促。残りの歩数と時間が先に出ます</figcaption></figure>
-<figure><div class="device"><img src="images/nlist.png" alt="通知ごとの設定の一覧"></div><figcaption>種類ごとに変えられます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/notice.png" alt="催促の通知。見出しは「11時台達成まで104歩」"></div><figcaption>催促。あと何歩かが先に出ます</figcaption></figure>
+<figure><div class="device"><img src="images/guide/nlist.png" alt="通知ごとの設定の一覧"></div><figcaption>種類ごとに変えられます</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>種類</th><th>届くとき（最初の設定）</th></tr></thead><tbody>
 <tr><th>定時の通知</th><td>歩く時間帯の間、1時間ごと</td></tr>
-<tr><th>催促</th><td>その1時間の目標に届くまで、10分おき（1時間に6回。0分の1回は定時の通知）</td></tr>
+<tr><th>催促</th><td>その1時間の目標に届くまで、30分おき（1時間に2回。0分の1回は定時の通知）</td></tr>
 <tr><th>1時間の目標達成</th><td>その1時間の目標に届いたとき</td></tr>
 <tr><th>1日の目標達成</th><td>1日の目標に届いたとき、1日1回</td></tr>
 <tr><th>レポート</th><td>歩く時間帯が終わる時刻</td></tr>
 </tbody></table></div>
 <p>1日の目標に届いたら、定時の通知と催促はその日はもう来ません。</p>
 <h3>回数や時間を変える</h3>
-<p>設定の「通知ごとの設定」で種類を選びます。オン・オフ、音と振動のほか、定時の通知は間隔、催促は1時間の通知回数（1〜12回）を変えられます。どちらも送る時間帯を選べます。レポートは時刻を変えられます。</p>
-<p>「テスト通知」を押すと、5秒後に見本が届きます。「いつ届く？」では、いまの設定で届く時刻を確かめられます。</p>
+<p>設定の「通知ごとの設定」で種類を選びます。オン・オフ、音と振動のほか、定時の通知は間隔、催促は1時間の通知回数（1・2・3・4・5・6・10・12回。12回なら5分ごと）を変えられます。どちらも送る時間帯を選べます。レポートは時刻を変えられます。</p>
+<p>「いつ届く？」では、いまの設定で届く時刻を確かめられます。</p>
+<h3>鳴らし方を選ぶ（通知・アラーム）</h3>
+<p>催促の鳴らし方は「通知」と「アラーム」から選べます。はじめは通知です。iPhoneは設定の「催促の鳴らし方」、Apple Watchは「通知ごとの設定」の「催促」の中で選びます。どちらで変えても、もう一方にそろいます。</p>
+<p>「アラーム」にすると、催促を、止めるまで鳴り続けるiPhoneのアラームで知らせます（iOS 26以降）。iPhoneがロック中ならApple Watchも鳴ります。鳴る時刻と見出しは催促の通知と同じで、そのあいだ催促の通知は出しません。その時間の目標に届くと、その時間の残りのアラームは取り消されます。はじめて選んだときに、iPhoneでアラームの許可を求められます。</p>
 </section>
 
-<section id="face"><h2>文字盤</h2>
-<div class="shots wide"><figure><div class="face"><img src="images/widget.png" alt="長方形の文字盤の表示"></div><figcaption>長方形の表示。しばらく歩いていないと、ひとこと付きます</figcaption></figure>
-<figure><div class="face"><img src="images/modes.png" alt="上が毎時、下が累計の長方形の表示"></div><figcaption>上が「毎時」、下が「累計」</figcaption></figure></div>
+<section id="police"><h2>担当の警官</h2>
+<p>通知やレポートでは、担当の警官が声をかけます。設定の「担当の警官」で、4つから選べます。</p>
+<div class="officers"><figure><img src="images/guide/officer-male.png" alt="男性の警官" loading="lazy"><figcaption>あゆむ（男性）</figcaption></figure><figure><img src="images/guide/officer-female.png" alt="女性の警官" loading="lazy"><figcaption>あゆみ（女性）</figcaption></figure><figure><img src="images/guide/officer-veteran.png" alt="ベテランの警官" loading="lazy"><figcaption>歩吉</figcaption></figure></div>
+<div class="tw"><table><thead><tr><th>担当</th><th>話し方</th><th>催促のことば</th></tr></thead><tbody>
+<tr><th>男性</th><td>クールで厳しい。短く言い切る</td><td>「立て。歩け。以上だ。」</td></tr>
+<tr><th>女性</th><td>クールで厳しい。丁寧語</td><td>「立って歩きなさい。見ていますよ。」</td></tr>
+<tr><th>ベテラン</th><td>昭和の刑事ドラマ風</td><td>「いつまで座っとる。立って歩け！」</td></tr>
+<tr><th>なし</th><td>顔を出さない、普通の案内文</td><td>「立って歩きましょう。」</td></tr>
+</tbody></table></div>
+<p>通知の見出しと数字（あと何歩、残り何分）は、どの担当でも同じです。セリフは本文の最後に付きます。</p>
+<h3>表情が変わる</h3>
+<p>レポートの警官の顔は、その日の進み具合で変わります。目標を達成すると大喜び、計画どおりか進んでいればうれしい顔、遅れていると怒った顔になります。</p>
+<h3>服が増える</h3>
+<p>1日の目標を続けて達成すると、担当の警官の新しい服が開きます。くわしくは<a href="#history">履歴とごほうび</a>にあります。</p>
+</section>
+
+<section id="face"><h2>コンプリケーション</h2>
+<div class="shots"><figure><div class="device"><img src="images/guide/face.png" alt="丸の「毎時」448／552、丸の「合計」2928／8000、長方形の「毎時と合計」"></div><figcaption>上の左が「毎時」、右が「合計」、下が「毎時と合計」</figcaption></figure></div>
+<p>文字盤に置く小さな表示を、Appleでは「コンプリケーション」と呼びます。Walk Policeには3種類あり、「毎時」と「合計」は文字盤に合わせて丸・角・1行の形で置けます。</p>
+<div class="tw"><table><thead><tr><th>種類</th><th>形</th><th>出すもの</th></tr></thead><tbody>
+<tr><th>毎時</th><td>丸</td><td>いまの1時間の歩数と目標。輪が進み具合</td></tr>
+<tr><th>毎時</th><td>角</td><td>文字盤の角の縁に沿って1行。「11時台あと104」</td></tr>
+<tr><th>毎時</th><td>1行</td><td>文字盤の上下の横長の枠に1行。「11時台 あと104歩」</td></tr>
+<tr><th>合計</th><td>丸</td><td>今日の歩数と1日の目標。輪が進み具合</td></tr>
+<tr><th>合計</th><td>角</td><td>文字盤の角の縁に沿って1行。「今日あと5072」</td></tr>
+<tr><th>合計</th><td>1行</td><td>文字盤の上下の横長の枠に1行。「今日 あと5072歩」</td></tr>
+<tr><th>毎時と合計</th><td>長方形</td><td>いまやることの一言、今日の歩数と目標、この1時間の歩数と目標、あと何分か</td></tr>
+</tbody></table></div>
 <ol>
 <li>文字盤を長押しして「編集」を押します。</li>
 <li>左へスワイプして「コンプリケーション」の画面にします。</li>
-<li>置きたい場所をタップし、一覧から「Walk Police」を選びます。</li>
+<li>置きたい場所をタップし、一覧から「Walk Police」の表示を選びます。</li>
 </ol>
-<p>長方形は「毎時」と「累計」から選べます。「毎時」は、いまの1時間の歩数と、目標まであと何分かを出します。「累計」は、今日の合計の歩数を出します。</p>
-<p>「累計」、角、1行の表示では、いまの1時間の目標も出ます。丸い表示は、今日の歩数と進み具合だけです。</p>
+<p>時間が変わるたびに、次の1時間の目標へ切り替わります。</p>
+</section>
+
+<section id="iphone"><h2>iPhone</h2>
+<div class="shots">
+<figure><div class="device phone"><img src="images/guide/phone_today.png" alt="iPhoneの今日の画面"></div><figcaption>今日の歩数と、いまの1時間の目標</figcaption></figure>
+<figure><div class="device phone"><img src="images/guide/phone_history.png" alt="iPhoneの履歴"></div><figcaption>日ごとの履歴。Apple Watchより前までさかのぼれます</figcaption></figure>
+<figure><div class="device phone"><img src="images/guide/phone_rewards.png" alt="iPhoneのごほうび"></div><figcaption>ごほうびの一覧</figcaption></figure>
+</div>
+<p>iPhoneのWalk Policeでは、「今日」「履歴」「ごほうび」「設定」を見られます（iOS 17以降）。設定はApple WatchとiPhoneのどちらで変えても、もう一方に送られます。ホーム画面とロック画面のウィジェットもあります。</p>
+<p><b>Apple Watchがなくても使えます。</b>iPhoneのアプリだけで、iPhoneのヘルスケアの歩数（iPhoneを持ち歩いた分）から、1時間ごとの目標、あと何歩か、グラフ、履歴、ごほうびを見られます。文字盤のコンプリケーションと、手首への通知はApple Watchが必要です。</p>
+<p>設定の「iPhoneにも通知」を入れると、Apple Watchと同じ通知がiPhoneにも届きます（はじめは切ってあります）。Apple Watchを着けているときは、両方に届くことがあります。</p>
+</section>
+
+<section id="count"><h2>歩数の数え方</h2>
+<p>Walk Policeは、歩数をヘルスケアから読みます。ただ、Apple Watch（iPhone）が数えた歩数がヘルスケアに記録されるまでには、数分かかることがあります。そのあいだは、歩いたのに数字が増えなかったり、目標に届いているのに催促が来たりします。これはヘルスケアの記録のしくみによるものです。</p>
+<p>そこで、設定の「歩数の数え方」で「すぐ反映」を選べるようにしています。「すぐ反映」では、ヘルスケアとは別に、時計（iPhone）のモーションセンサー（歩数計）が数えた今日の歩数を直接読みます。ヘルスケアの数より多ければ、そちらを使います。</p>
+<div class="tw"><table><thead><tr><th>数え方</th><th>使う歩数</th><th>数字が増えるタイミング</th></tr></thead><tbody>
+<tr><th>ヘルスケアのみ（はじめの設定）</th><td>ヘルスケアの歩数</td><td>ヘルスケアに記録されてから。数分遅れることがあります</td></tr>
+<tr><th>すぐ反映</th><td>ヘルスケアの歩数と、モーションセンサーの歩数の多い方</td><td>アプリを開いている間は、歩くたびに数秒おき</td></tr>
+</tbody></table></div>
+<ul>
+<li>2つの数は足しません。多い方を使うので、同じ歩数を二重に数えることはありません。</li>
+<li>モーションセンサーの歩数は、Apple Watchを着けていた間（iPhoneは持ち歩いていた間）の分です。</li>
+<li>センサーはいつも動いているので、「すぐ反映」にしても電池はほとんど減りません。</li>
+<li>ヘルスケアに記録が追いつけば、どちらの数え方でも同じ数になります。</li>
+</ul>
+<h3>どこで変えるか</h3>
+<ul>
+<li><b>Apple Watch</b>：グラフの左上の歯車 →「歩く時間帯」（開始・終了）のすぐ下の「歩数の数え方」</li>
+<li><b>iPhone</b>：下のタブの「設定」→「歩く時間帯」のすぐ下の「歩数の数え方」</li>
+</ul>
+<p>どちらで変えても、もう一方にそろいます。</p>
 </section>
 
 <section id="help"><h2>困ったとき</h2>
 <h3>歩いたのに催促が来た</h3>
-<p>Apple Watchの都合で、歩数の確認が遅れることがあります。アプリを開くと、すぐ最新になります。</p>
+<p>「ヘルスケアのみ」（はじめの設定）では、歩数が数分遅れて反映されます。そのあいだに催促が来ることがあります。すぐ数字に出したいときは、設定の「歩数の数え方」を「すぐ反映」にしてください（<a href="#count">歩数の数え方</a>）。「すぐ反映」なら、アプリを開くとすぐ最新になります。</p>
 <h3>通知が来ない</h3>
 <p>設定の「通知する」と「通知ごとの設定」がオンか確かめてください。オンなのに来ないときは、Apple Watchの「設定」の「通知」で、Walk Policeの通知が許可されているか確かめます。</p>
 <h3>歩数が0のまま</h3>
 <p>ヘルスケアで、Walk Policeに歩数の読み取りを許可しているか確かめてください。</p>
 <h3>通知が多い</h3>
-<p>「催促」の「1時間の通知回数」を2回にするか、オフにしてください。定時の通知だけでも使えます。</p>
+<p>「催促」の「1時間の通知回数」を1回にするか、オフにしてください。定時の通知だけでも使えます。</p>
 </section>
 </main>
 </div>

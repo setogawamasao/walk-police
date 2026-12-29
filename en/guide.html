@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to use | Walk Police</title>
-<meta name="claude:search" content="How-to guide for Walk Police, an Apple Watch step app: getting started, the chart, hourly and total modes, targets, report, notifications, watch face and troubleshooting, with real screenshots and tables. Help, user guide.">
+<meta name="claude:search" content="How-to guide for Walk Police, an Apple Watch step app: getting started, the chart, hour and total views, targets, report, history and rewards, notifications, officers, complications, iPhone, step counting and troubleshooting, with real screenshots and tables. Help, user guide.">
 <meta name="description" content="How to set up and use Walk Police on Apple Watch: the chart, targets, notifications and watch face.">
 <link rel="icon" href="../images/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="../style.css?v=20261219">
+<link rel="stylesheet" href="../guide.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -17,109 +17,185 @@
 </defs></svg>
 <header><div class="in">
 <a class="brand" href="index.html"><svg><use href="#logo"/></svg>Walk Police</a>
-<nav><a class="keep" href="guide.html">How to use</a><a class="keep" href="../index.html">日本語</a></nav>
+<nav class="gnav"><a href="index.html">TOP</a><a href="guide.html" aria-current="page">How to use</a><a class="en" href="../index.html">日本語</a></nav>
 </div></header>
 <div class="ghead">
 <div class="in"><h1>How to use</h1><p>Set your goal and walking hours once. After that, just walk when your wrist tells you to. The examples here use a goal of 8,000 steps between 8:00 and 21:00.</p></div>
 </div>
 <div class="in guide">
-<nav class="toc" aria-label="Contents"><a href="#start">Get started</a><a href="#graph">Chart</a><a href="#mode">Hour and Total</a><a href="#plan">Targets</a><a href="#report">Report</a><a href="#notice">Notifications</a><a href="#face">Watch face</a><a href="#help">Troubleshooting</a></nav>
+<nav class="toc" aria-label="Contents"><a href="#start">Get started</a><a href="#graph">Chart</a><a href="#mode">Hour and Total</a><a href="#plan">Targets</a><a href="#report">Report</a><a href="#history">History and rewards</a><a href="#notice">Notifications</a><a href="#police">Your officer</a><a href="#face">Complications</a><a href="#iphone">iPhone</a><a href="#count">Step counting</a><a href="#help">Troubleshooting</a></nav>
 <main>
 <section id="start"><h2>Get started</h2>
 <ol>
 <li>Open the app. When asked, allow access to Health, motion and notifications. The app uses them to count your steps and send reminders.</li>
-<li>Tap the gear at the top left, then set “Daily goal” and “Walking hours”, the hours you want to walk.</li>
+<li>Tap the gear at the top left and set your “Daily goal” and “Walking hours”.</li>
 <li>Under “Your officer”, choose who comes to remind you.</li>
-<li>Add Walk Police to your watch face. See <a href="#face">Watch face</a> for the steps.</li>
+<li>Add a complication to your watch face. See <a href="#face">Complications</a>.</li>
 </ol>
-<div class="shots"><figure><div class="device"><img src="images/settings.png" alt="Settings screen with a daily goal of 8,000 steps"></div><figcaption>+ and − change the goal by 500 steps</figcaption></figure></div>
-<p>The app has three pages: the chart, your targets and the report. Swipe up or down, or turn the Digital Crown, to move between them.</p>
+<div class="shots"><figure><div class="device"><img src="images/guide/settings.png" alt="Settings screen with a daily goal of 8,000 steps"></div><figcaption>+ and − change the goal by 500 steps</figcaption></figure></div>
+<h3>A daily goal of about 8,000 steps</h3>
+<p>Walk Police starts with a goal of 8,000 steps. National guidelines and large studies point to about this number.</p>
+<ul class="ev">
+<li><p class="src">Ministry of Health, Labour and Welfare, Japan<br><a href="https://kennet.mhlw.go.jp/information/information/exercise/s-00-002">Physical Activity and Exercise Guide for Health Promotion 2023 (adults)</a><br><a href="https://kennet.mhlw.go.jp/information/information/exercise/s-00-004.html">Same guide (older adults)</a> (in Japanese)</p><p class="fact">Adults: 60 minutes or more of walking or similar activity a day (<b>about 8,000 steps or more</b>). Older adults: 40 minutes or more (<b>about 6,000 steps or more</b>). It also recommends <b>not sitting for too long</b>.</p></li>
+<li><p class="src">Analysis of 15 studies<br><a href="https://pubmed.ncbi.nlm.nih.gov/35247352/">Paluch et al., Lancet Public Health (2022)</a></p><p class="fact">The more steps, the lower the risk of death. The benefit leveled off at <b>about 8,000–10,000 steps a day</b> for people under 60, and <b>about 6,000–8,000</b> for people 60 and over.</p></li>
+<li><p class="src">Analysis of 57 studies<br><a href="https://pubmed.ncbi.nlm.nih.gov/40713949/">Ding et al., Lancet Public Health (2025)</a></p><p class="fact">Compared with 2,000 steps a day, people who walked <b>7,000 steps</b> had a <b>47% lower</b> risk of death.</p></li>
+</ul>
+<p class="fine">These studies look at how steps relate to health. They do not mean that walking will always prevent disease. If you have a medical condition or have been told not to exercise, talk to your doctor.</p>
+<p>The app has four pages, one above the other. Swipe up or down, or turn the Digital Crown, to move between the chart, targets, report and daily history.</p>
 </section>
 
 <section id="graph"><h2>Chart</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/hourly.png" alt="Hourly chart"></div><figcaption>The white line is the target for each hour</figcaption></figure>
-<figure><div class="device"><img src="images/pick.png" alt="Chart with a callout: 10:00, 128 steps, plan 514, minus 386"></div><figcaption>Tap to see your steps, the plan and the difference</figcaption></figure>
+<figure><div class="device"><img src="images/guide/hourly.png" alt="Hourly chart"></div><figcaption>The white line is the target for each hour</figcaption></figure>
+<figure><div class="device"><img src="images/guide/pick.png" alt="Chart with a callout: 10:00, 128 steps, plan 514, minus 386"></div><figcaption>Tap to see your steps, the plan and the difference</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>Bar color</th><th>Meaning</th></tr></thead><tbody>
-<tr><th>Green</th><td>You reached the target for that hour</td></tr><tr><th>Light blue</th><td>The current hour, target not reached yet</td></tr><tr><th>Orange</th><td>You missed the target for that hour</td></tr>
+<tr><th>Green</th><td>Hours where you reached the target</td></tr><tr><th>Orange</th><td>Hours where you have not reached the target</td></tr><tr><th>Red</th><td>The current hour is almost over and you are not there yet (Hour: the last 5 minutes. Total: from 30 minutes before your walking hours end)</td></tr>
 <tr><th>Gray</th><td>Steps outside your walking hours</td></tr>
 </tbody></table></div>
 <p>The chart covers the walking hours you set. If you walk before the start or after the end, one extra bar appears on the left (&lt;) or right (&gt;). Tap it to see how many steps, such as “Before start 2”. They still count toward your daily total.</p>
-<h3>Look back at an hour you missed</h3>
-<p>Select a bar to see that hour's steps, the plan and the difference in a white callout. A minus number is how many steps you were short.</p>
+<h3>Look back at the hours you missed</h3>
+<p>Pick a bar, and a white callout shows that hour's steps, the plan and the difference. A minus number is how far short of the plan you were.</p>
 <ol>
-<li>Tap anywhere on the chart to select the nearest hour. You don't have to hit the bar exactly.</li>
-<li>Turn the Digital Crown to move to the next or previous hour.</li>
-<li>Tap again or wait 8 seconds to go back.</li>
+<li>Tap anywhere on the chart and the nearest hour is picked. You don't need to hit the bar exactly.</li>
+<li>Turn the Digital Crown to move to the next hour.</li>
+<li>Tap again, or wait 8 seconds, to go back.</li>
 </ol>
 </section>
 
 <section id="mode"><h2>Hour and Total</h2>
-<p>Switch between them with the button at the top right. Your choice applies to both the first and second pages.</p>
+<p>Switch with the button at the top right. The setting is shared by pages 1 and 2.</p>
 <div class="tw"><table><thead><tr><th>View</th><th>What you see</th><th>Target</th></tr></thead><tbody>
-<tr><th>Hour</th><td>Steps in the current hour</td><td>The steps you have left, divided by the hours you have left. Recalculated every hour</td></tr>
-<tr><th>Total</th><td>Steps so far today</td><td>The total you should have by the end of this hour if you're on plan</td></tr>
+<tr><th>Hour</th><td>Steps in the current hour</td><td>Your remaining steps divided by the hours left. Worked out again every hour</td></tr>
+<tr><th>Total</th><td>Your total steps today</td><td>The total you would have by the end of this hour if you follow the plan</td></tr>
 </tbody></table></div>
-<p>Use Hour to see how much to walk right now, and Total to check your pace for the day.</p>
+<p>Use Hour to see how many steps to walk now, and Total to see your pace for the day.</p>
 </section>
 
 <section id="plan"><h2>Targets</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/plan_h.png" alt="Hour view. 11:00 hour goal 552, 104 steps left, 2 min to finish"></div><figcaption>Hour: 104 steps to go, about 2 minutes</figcaption></figure>
-<figure><div class="device"><img src="images/beat.png" alt="11:00 hour goal 552, 12:00 hour goal 545, over goal plus 71"></div><figcaption>Pass the target and you'll see “Over goal” and the next hour's target</figcaption></figure>
-<figure><div class="device"><img src="images/plan_t.png" alt="Total view. 11:00 hour goal 2,462"></div><figcaption>Total: what's left today and how far you are from the plan</figcaption></figure>
-<figure><div class="device"><img src="images/explain.png" alt="Explanation of Time to finish"></div><figcaption>Tap a row to see what it means and how it's calculated</figcaption></figure>
+<figure><div class="device"><img src="images/guide/plan_h.png" alt="Hour view. 11:00 hour goal 552, 104 steps left, 2 min to finish"></div><figcaption>Hour: 104 steps to go, about 2 minutes</figcaption></figure>
+<figure><div class="device"><img src="images/guide/beat.png" alt="11:00 hour goal 552, 12:00 hour goal 545, over goal plus 71"></div><figcaption>Pass the target and you'll see “Over goal”, plus the target for the next hour</figcaption></figure>
+<figure><div class="device"><img src="images/guide/plan_t.png" alt="Total view. 11:00 hour goal 2,462"></div><figcaption>Total: what's left today and how far you are from the plan</figcaption></figure>
+<figure><div class="device"><img src="images/guide/explain.png" alt="Explanation of Time to finish"></div><figcaption>Tap a row to see what it means and how it's calculated</figcaption></figure>
 </div>
-<p>“Time to finish” is based on your walking pace over the last 7 days. Until there's enough data, it uses 100 steps per minute.</p>
-<p>In the Total view, “11:00 hour goal” isn't just the steps for the 11:00 hour. It's the total for the day you should have by 12:00.</p>
-<p>Once you reach this hour's target, the next hour's target appears right below it. It goes down as you keep walking. It doesn't appear in the last hour.</p>
+<p>“Time to finish” uses the speed you walked at over the last 7 days. Until there is enough data, it uses 100 steps a minute.</p>
+<p>Once you reach this hour's target, the target for the next hour appears just below. The more you keep walking, the lower that number gets. It does not appear in the last hour.</p>
+<p>In Total, the “11:00 hour goal” is not the steps for 11:00 alone. It is the daily total you should have by 12:00.</p>
 </section>
 
 <section id="report"><h2>Report</h2>
-<div class="shots"><figure><div class="device"><img src="images/report.png" alt="Today's report: 2,928 steps, 37%, 117 kcal, about 1.5 bananas"></div><figcaption>Steps, progress and a word from your officer</figcaption></figure></div>
-<p>The report turns the calories you've burned today into food, such as bananas or bowls of ramen. The food calories are approximate.</p>
+<div class="shots"><figure><div class="device"><img src="images/guide/report.png" alt="Today's report: 2,928 steps, 37%, 117 kcal, about 1.5 bananas"></div><figcaption>Steps, progress and a word from your officer</figcaption></figure></div>
+<p>The calories you burned today are shown as food, such as bananas or bowls of ramen. Food calories are estimates.</p>
+</section>
+
+<section id="history"><h2>History and rewards</h2>
+<div class="shots">
+<figure><div class="device"><img src="images/guide/history.png" alt="Daily history"></div><figcaption>Page 4: your steps for each day, and whether you hit your goal</figcaption></figure>
+<figure><div class="device"><img src="images/guide/celebrate.png" alt="Reward unlocked: a new outfit"></div><figcaption>Hit your goal day after day to unlock new outfits for your officer</figcaption></figure>
+</div>
+<p>Days you hit your goal get a green check. Other days show what percentage of the goal you reached. Tap a row to see that day's hourly chart.</p>
+<p>Hit your daily goal on consecutive days, and a new outfit picture for your officer unlocks at 3, 7, 14, 30, 60 and 100 days. Once unlocked, a picture stays even if your streak breaks. Open the list from “Rewards” at the top of History.</p>
 </section>
 
 <section id="notice"><h2>Notifications</h2>
 <div class="shots">
-<figure><div class="device"><img src="images/notice.png" alt="Reminder notification titled: 104 to go, 2 min"></div><figcaption>A reminder. Steps and minutes left come first</figcaption></figure>
-<figure><div class="device"><img src="images/nlist.png" alt="List of notification settings"></div><figcaption>Each kind has its own settings</figcaption></figure>
+<figure><div class="device"><img src="images/guide/notice.png" alt="Reminder notification titled: 104 to go, 2 min"></div><figcaption>A reminder. The steps to go come first</figcaption></figure>
+<figure><div class="device"><img src="images/guide/nlist.png" alt="List of notification settings"></div><figcaption>Each kind has its own settings</figcaption></figure>
 </div>
 <div class="tw"><table><thead><tr><th>Kind</th><th>When it arrives (default)</th></tr></thead><tbody>
 <tr><th>Regular</th><td>Every hour during your walking hours</td></tr>
-<tr><th>Reminder</th><td>Every 10 minutes until you reach this hour's target (6 per hour, counting the regular one on the hour)</td></tr>
+<tr><th>Reminder</th><td>Every 30 minutes until you reach this hour's target (2 per hour, counting the regular one on the hour)</td></tr>
 <tr><th>Hour goal reached</th><td>When you reach this hour's target</td></tr>
-<tr><th>Daily goal</th><td>When you reach your daily goal, once a day</td></tr>
+<tr><th>Daily goal</th><td>Once a day, when you reach your daily goal</td></tr>
 <tr><th>Report</th><td>When your walking hours end</td></tr>
 </tbody></table></div>
 <p>Once you reach your daily goal, regular notifications and reminders stop for the rest of the day.</p>
 <h3>Change how often and when</h3>
-<p>In Settings, open “Customize” and choose a kind. You can turn it on or off and choose whether it uses sound and haptics. For Regular, you can set the interval. For Reminder, you can set how many per hour (1 to 12). Both let you choose the hours. For Report, you can set the time.</p>
-<p>Tap “Test notification” and a sample arrives 5 seconds later. “When do they arrive?” shows the times for your current settings.</p>
+<p>In Settings, open “Customize” and choose a kind. You can turn it on or off and choose sound and haptics. For Regular, you can set the interval. For Reminder, you can set how many per hour (1, 2, 3, 4, 5, 6, 10 or 12; 12 means every 5 minutes). Both let you choose the hours. For Report, you can set the time.</p>
+<p>“When do they arrive?” shows the times for your current settings.</p>
+<h3>Notification or alarm</h3>
+<p>Reminders can come as a “Notification” or an “Alarm”. The default is Notification. On iPhone, choose it under “Reminder style” in Settings. On Apple Watch, choose it under “Customize” → “Reminder”. Change it on either one, and the other follows.</p>
+<p>With “Alarm”, reminders ring as an iPhone alarm until you stop it (iOS 26 or later). When your iPhone is locked, your Apple Watch rings too. Alarms ring at the same times and with the same titles as reminder notifications, and reminder notifications are off meanwhile. When you reach this hour's target, the rest of that hour's alarms are canceled. The first time you choose it, your iPhone asks you to allow alarms.</p>
 </section>
 
-<section id="face"><h2>Watch face</h2>
-<div class="shots wide"><figure><div class="face"><img src="images/widget.png" alt="Rectangular watch face display"></div><figcaption>The rectangular display. If you haven't walked for a while, a short comment appears</figcaption></figure>
-<figure><div class="face"><img src="images/modes.png" alt="Two rectangular displays: Hour on top, Total below"></div><figcaption>Hour on top, Total below</figcaption></figure></div>
+<section id="police"><h2>Your officer</h2>
+<p>Your officer speaks to you in notifications and the report. Choose from four under “Your officer” in Settings.</p>
+<div class="officers"><figure><img src="../images/guide/officer-male.png" alt="Male officer" loading="lazy"><figcaption>Male</figcaption></figure><figure><img src="../images/guide/officer-female.png" alt="Female officer" loading="lazy"><figcaption>Female</figcaption></figure><figure><img src="../images/guide/officer-veteran.png" alt="Veteran officer" loading="lazy"><figcaption>Veteran</figcaption></figure></div>
+<div class="tw"><table><thead><tr><th>Officer</th><th>Style</th><th>A reminder line</th></tr></thead><tbody>
+<tr><th>Male</th><td>Cool and strict. Short and to the point</td><td>“Stand. Walk. That's all.”</td></tr>
+<tr><th>Female</th><td>Cool and strict. Polite</td><td>“Get up and walk. I'm watching.”</td></tr>
+<tr><th>Veteran</th><td>Like an old-school TV detective</td><td>“Still sitting? Get up and walk!”</td></tr>
+<tr><th>None</th><td>No face, plain messages</td><td>“Time to stand up and walk.”</td></tr>
+</tbody></table></div>
+<p>Notification titles and numbers (steps to go, minutes left) are the same for every officer. The line comes at the end of the message.</p>
+<h3>Faces that change</h3>
+<p>In the report, your officer's face changes with your progress: thrilled when you reach your goal, happy when you are on or ahead of plan, and angry when you are behind.</p>
+<h3>New outfits</h3>
+<p>Hit your daily goal day after day to unlock new outfits for your officer. See <a href="#history">History and rewards</a>.</p>
+</section>
+
+<section id="face"><h2>Complications</h2>
+<div class="shots"><figure><div class="device"><img src="images/guide/face.png" alt="Round Hour 448/552, round Total 2928/8000, and the rectangular Hour &amp; Total"></div><figcaption>Top left: Hour. Top right: Total. Bottom: Hour &amp; Total</figcaption></figure></div>
+<p>Apple calls the small displays on a watch face “complications”. Walk Police has three. Hour and Total can be placed as a circle, a corner or a single line, to fit your watch face.</p>
+<div class="tw"><table><thead><tr><th>Kind</th><th>Shape</th><th>What it shows</th></tr></thead><tbody>
+<tr><th>Hour</th><td>Circle</td><td>Steps and target for the current hour. The ring shows progress</td></tr>
+<tr><th>Hour</th><td>Corner</td><td>One line along the corner of the face: the steps to go this hour</td></tr>
+<tr><th>Hour</th><td>Line</td><td>One line in the wide slot at the top or bottom of the face, such as “11:00 104 to go”</td></tr>
+<tr><th>Total</th><td>Circle</td><td>Today's steps and your daily goal. The ring shows progress</td></tr>
+<tr><th>Total</th><td>Corner</td><td>One line along the corner of the face: the steps to go today</td></tr>
+<tr><th>Total</th><td>Line</td><td>One line in the wide slot at the top or bottom of the face, such as “Today 5072 to go”</td></tr>
+<tr><th>Hour &amp; Total</th><td>Rectangle</td><td>What to do now, today's steps and goal, this hour's steps and target, and how many minutes to go</td></tr>
+</tbody></table></div>
 <ol>
 <li>Touch and hold the watch face, then tap “Edit”.</li>
-<li>Swipe left until you reach the “Complications” screen.</li>
-<li>Tap the spot you want, then choose “Walk Police” from the list.</li>
+<li>Swipe left to the complications screen.</li>
+<li>Tap a spot and choose a Walk Police complication from the list.</li>
 </ol>
-<p>The rectangular display comes in two versions. Hour shows this hour's steps and how many minutes are left to reach the target. Total shows your steps for the day.</p>
-<p>The Total, corner and single-line displays also show this hour's target. The round one shows only today's steps and progress.</p>
+<p>Each new hour, it switches to the next hour's target.</p>
+</section>
+
+<section id="iphone"><h2>iPhone</h2>
+<div class="shots">
+<figure><div class="device phone"><img src="images/guide/phone_today.png" alt="Today on iPhone"></div><figcaption>Today's steps and this hour's target</figcaption></figure>
+<figure><div class="device phone"><img src="images/guide/phone_history.png" alt="History on iPhone"></div><figcaption>Daily history, going back to before you had an Apple Watch</figcaption></figure>
+<figure><div class="device phone"><img src="images/guide/phone_rewards.png" alt="Rewards on iPhone"></div><figcaption>Your rewards</figcaption></figure>
+</div>
+<p>Walk Police on iPhone has Today, History, Rewards and Settings (iOS 17 or later). Change a setting on either Apple Watch or iPhone, and it is sent to the other. There are also Home Screen and Lock Screen widgets.</p>
+<p><b>You can use it without an Apple Watch.</b> The iPhone app alone uses the steps in your iPhone's Health (the steps you walked carrying your iPhone) to show hourly targets, steps to go, charts, history and rewards. Watch face complications and notifications on your wrist need an Apple Watch.</p>
+<p>Turn on “Also notify on iPhone” in Settings to get the same notifications on your iPhone as on your Apple Watch (off by default). While you wear your Apple Watch, you may get both.</p>
+</section>
+
+<section id="count"><h2>Step counting</h2>
+<p>Walk Police reads your steps from Health. But it can take a few minutes for the steps your Apple Watch (or iPhone) counts to be recorded in Health. Until then, the number may not go up even though you walked, and you may get a reminder after you reached the target. This is how Health records steps.</p>
+<p>So you can choose “Instant” under “Step counting” in Settings. With Instant, the app also reads today's steps directly from the motion sensor (step counter) on your watch or iPhone, and uses that number when it is higher than Health's.</p>
+<div class="tw"><table><thead><tr><th>Setting</th><th>Steps used</th><th>When the number goes up</th></tr></thead><tbody>
+<tr><th>Health only (default)</th><td>Steps in Health</td><td>Once Health records them. Steps show up a few minutes late</td></tr>
+<tr><th>Instant</th><td>The higher of Health and the motion sensor</td><td>Every few seconds while the app is open</td></tr>
+</tbody></table></div>
+<ul>
+<li>The two numbers are never added together. The higher one is used, so no step is counted twice.</li>
+<li>The motion sensor counts only while you wear your Apple Watch (or carry your iPhone).</li>
+<li>The sensor is always running, so Instant uses almost no extra battery.</li>
+<li>Once Health catches up, both settings show the same number.</li>
+</ul>
+<h3>Where to change it</h3>
+<ul>
+<li><b>Apple Watch</b>: the gear at the top left of the chart, then “Step counting” just below “Walking hours” (start and end)</li>
+<li><b>iPhone</b>: the Settings tab at the bottom, then “Step counting” just below “Walking hours”</li>
+</ul>
+<p>Change it on either one, and the other follows.</p>
 </section>
 
 <section id="help"><h2>Troubleshooting</h2>
 <h3>I walked, but still got a reminder</h3>
-<p>Apple Watch sometimes delays step updates. Open the app to refresh right away.</p>
+<p>With “Health only” (the default), steps show up a few minutes late, so a reminder can arrive in the meantime. To see steps right away, set “Step counting” to “Instant” in Settings (see <a href="#count">Step counting</a>). With Instant, opening the app brings the number up to date right away.</p>
 <h3>I'm not getting notifications</h3>
 <p>In the app's Settings, check that “Notify me” is on, and that each kind is on under “Customize”. If they are, open the Settings app on your Apple Watch, go to Notifications, and check that Walk Police is allowed.</p>
 <h3>My steps stay at 0</h3>
 <p>In Health, check that Walk Police is allowed to read your steps.</p>
 <h3>I get too many notifications</h3>
-<p>Set Reminder to 2 per hour, or turn it off. The regular notifications work fine on their own.</p>
+<p>Set “Per hour” under “Reminder” to 1, or turn reminders off. The regular notifications alone are enough to use the app.</p>
 </section>
 </main>
 </div>
