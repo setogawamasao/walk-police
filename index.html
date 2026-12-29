@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Walk Police｜1時間ごとに歩かせるApple Watchアプリ</title>
-<meta name="claude:search" content="Walk Police（ウォークポリス）の紹介サイトのデザイン見本。紺と黄色の盾ロゴを軸にしたシンプルなランディングページで、1日の歩数目標を1時間ごとに分ける仕組み、試せるつまみ、文字盤表示、機能一覧を載せている。Apple Watchアプリの紹介ページ。">
-<meta name="description" content="1日の目標歩数を1時間ごとの目標に分け、足りなければ手首に催促が来るApple Watchアプリ。">
+<title>Walk Police｜1日8,000歩は遠い。あと500歩なら、歩ける。</title>
+<meta name="claude:search" content="Walk Police（ウォークポリス）の紹介ページ。1日の歩数目標を1時間ごとに分けて「この1時間であと何歩」を出し、足りないと通知で知らせるApple Watchアプリを紹介している。毎時と合計の見方を載せている。">
+<meta name="description" content="1日の歩数目標を1時間ごとに分け、「この1時間であと何歩」を出すアプリ。Apple WatchでもiPhoneだけでも使えます。足りないときは通知が届きます。無料。">
 <link rel="icon" href="images/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="style.css?v=20261219">
+<link rel="stylesheet" href="style.css?v=20261229">
+<style>.anim{width:100%;aspect-ratio:540/800;border-radius:18px;overflow:hidden;background:#0E1C3D;box-shadow:0 18px 40px rgba(14,28,61,.18)}.anim video{display:block;width:100%;height:100%;object-fit:cover}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -18,113 +19,98 @@
 
 <header><div class="in">
 <a class="brand" href="index.html"><svg><use href="#logo"/></svg>Walk Police</a>
-<nav><a href="#how">しくみ</a><a href="#face">文字盤</a><a class="keep" href="guide.html">使い方</a><a class="keep en" href="en/index.html">EN</a></nav>
+<nav class="gnav"><a href="index.html" aria-current="page">TOP</a><a href="guide.html">使い方</a><a class="en" href="en/index.html">EN</a></nav>
 </div></header>
 
 <div class="hero">
 <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
 <div class="in">
-<div>
-<h1>8,000歩は遠い。<br><em>552歩</em>なら、<br>いま行ける。</h1>
-<p class="lead">Walk Policeは、1日の目標歩数を「この1時間の目標」に分けるApple Watchアプリです。足りなければ、手首に催促が来ます。</p>
-<div class="cta"><a class="btn" href="guide.html">使い方を見る</a><span class="soon">App Storeで配信中・watchOS 10以降</span></div>
+<div class="txt">
+<h1>1日8,000歩は遠い。<br><em>あと500歩</em>なら、歩ける。</h1>
+<p class="lead">Walk Policeは、1日の歩数目標を1時間ごとに分けるアプリです。Apple WatchでもiPhoneだけでも使えます。「この1時間であと何歩」を計算して、足りないときは通知で知らせます。歩くことを覚えておく必要はありません。</p>
 </div>
-<div class="device"><img src="images/plan_h.png" alt="11時台の目標552歩、残り104歩、予想終了時間 約2分の画面"></div>
+<figure class="hvid"><video src="images/promo.mp4" poster="images/promo_poster.jpg" controls playsinline preload="metadata" aria-label="Walk Policeの紹介動画（52秒・音声あり）"></video><figcaption>52秒でわかるWalk Police（音が出ます）</figcaption></figure>
+<div class="cta"><a class="btn" href="guide.html">使い方を見る</a><span class="soon"><span class="free">無料</span>App Storeで配信中・iOS 17以降（Apple WatchはwatchOS 10以降）</span></div>
 </div>
 </div>
-
-<div class="split"><div class="in">
-<div><b class="num">8,000</b><span>1日の目標歩数</span></div>
-<div><b class="num">÷ 13</b><span>歩く時間帯の残り（8時〜21時）</span></div>
-<div><b class="num">552<small style="font-size:.45em"> /時</small></b><span>この1時間にやること</span></div>
-</div></div>
 
 <main>
+
 <section id="vs"><div class="in">
 <span class="kicker">ある時とない時</span>
 <h2>Walk Policeがあると、<br>1日がこう変わる。</h2>
 <div class="vs"><div class="hd"><span>ないとき</span><span>Walk Policeがあるとき</span></div>
 <div class="row"><div class="vc no"><img class="ill" src="images/vs1-without-g.jpg" alt="" loading="lazy"><p data-l="ないとき">気づいたら夕方。歩数がぜんぜん足りない。</p></div><div class="vc yes"><img class="ill" src="images/vs1-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">1時間ごとの目標があるので、昼のうちに少しずつ歩ける。</p></div></div>
-<div class="row"><div class="vc no"><img class="ill" src="images/vs2-without-g2.jpg" alt="" loading="lazy"><p data-l="ないとき">「1日8,000歩」と言われても、いま何歩歩けばいいかわからない。</p></div><div class="vc yes"><img class="ill" src="images/vs2-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">「11時台の目標552歩、あと約2分」と、いまやることがわかる。</p></div></div>
-<div class="row"><div class="vc no"><img class="ill" src="images/vs3-without-g.jpg" alt="" loading="lazy"><p data-l="ないとき">仕事に夢中で、歩くのを忘れたまま何時間もたつ。</p></div><div class="vc yes"><img class="ill" src="images/vs3-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">その時間の目標に届くまで、警官が手首に催促に来る。</p></div></div>
-<div class="row"><div class="vc no"><img class="ill" src="images/vs4-without-g2.jpg" alt="" loading="lazy"><p data-l="ないとき">ゴールが遠すぎて、途中で歩くのをやめてしまう。</p></div><div class="vc yes"><img class="ill" src="images/vs4-with-g2.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">目標を超えて歩くほど、次の目標が減っていく。だから続けたくなる。</p></div></div>
-<div class="row"><div class="vc no"><img class="ill" src="images/vs5-without-g.jpg" alt="" loading="lazy"><p data-l="ないとき">夜にまとめて歩いて、なんとか帳尻を合わせる。</p></div><div class="vc yes"><img class="ill" src="images/vs5-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">歩ききったら釈放。夜はゆっくり休める。</p></div></div>
+<div class="row"><div class="vc no"><img class="ill" src="images/vs2-without-g2.jpg" alt="" loading="lazy"><p data-l="ないとき">「1日8,000歩」と言われても、いま何歩歩けば良いかわからない。</p></div><div class="vc yes"><img class="ill" src="images/vs2-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">「11時台の目標552歩、あと約2分」と、いまやることがわかる。</p></div></div>
+<div class="row"><div class="vc no"><img class="ill" src="images/vs3-without-g.jpg" alt="" loading="lazy"><p data-l="ないとき">仕事に夢中で、歩くのを忘れたまま何時間もたつ。</p></div><div class="vc yes"><img class="ill" src="images/vs3-with-g.jpg" alt="" loading="lazy"><p data-l="Walk Policeがあるとき">その時間の目標に届いていなければ、Apple WatchやiPhoneに通知が来る。</p></div></div>
 </div>
 </div></section>
 
-<section id="how"><div class="in two">
-<div>
+<section id="how" class="mist"><div class="in">
 <span class="kicker">しくみ</span>
-<h2>多く歩けば、<br>次の目標が減る。</h2>
-<p class="body">目標は1時間ごとに計算し直します。いま多めに歩くと、残りの時間に割り振る歩数が減り、次の目標がその場で下がります。夜にまとめて歩く前に、昼のうちに少しずつ立つきっかけになります。</p>
-<figure class="quote"><blockquote>「目標値が毎回減っていく楽しみがある」</blockquote><figcaption>毎日使っている開発者の感想</figcaption></figure>
-</div>
-<div class="try">
-<label for="walk">11時台に歩いた歩数<b id="w" class="num">552</b>歩</label>
-<input id="walk" type="range" min="0" max="1500" step="1" value="552">
-<div class="res"><div><span class="t">12時台の目標</span><span class="big num"><span id="t">552</span><small>歩</small></span></div><span class="d" id="d">目標どおり。次も同じです</span></div>
-<div class="bar"><i id="b" style="width:50%"></i></div>
-<small>1日8,000歩、8時〜21時に歩く設定で、11時までに2,480歩歩いていた場合。</small>
+<h2>「この1時間でやること」だけを見ればいい</h2>
+<div class="screens s4 anims">
+<figure><div class="anim"><img src="images/how1s_nt.jpg" alt="今日の目標 10,000歩の棒" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div><figcaption><b>1. 時間と歩数を決める</b>10,000歩、8時〜18時（10時間）</figcaption></figure>
+<figure><div class="anim"><video src="images/how2_nt.mp4" poster="images/how2_nt.jpg" autoplay muted loop playsinline preload="metadata" aria-label="毎時のグラフ。8時台、目標の線は1,000歩"></video></div><figcaption><b>2. 1時間ごとの目標</b>10,000歩 ÷ 10時間 → 1時間は1,000歩ずつ</figcaption></figure>
+<figure><div class="anim"><img src="images/how3s_nt2.jpg" alt="8時台に1,900歩、のこり1時間900歩。9時台からの棒に下向きの印" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div><figcaption><b>3. 多く歩けば、減る</b>8時台 1,900歩 → 残り9時間は900歩ずつ</figcaption></figure>
+<figure><div class="anim"><img src="images/how4_nt.jpg" alt="8時台が100歩、のこり1時間1,100歩" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div><figcaption><b>4. サボれば、増える</b>8時台 100歩 → 残り9時間は1,100歩ずつ</figcaption></figure>
 </div>
 </div></section>
 
-<section class="mist"><div class="in">
-<span class="kicker">催促</span>
-<h2>サボると、来る。</h2>
-<p class="body">その1時間の目標に届くまで、10分おきに手首へ。回数は1時間に1〜12回で変えられます。届いたら、その時間はもう来ません。担当は3人から選べます。普通の案内文だけにもできます。</p>
-<div class="lines">
-<div><p class="who">男性</p><p class="say">「立て。歩け。以上だ。」</p></div>
-<div><p class="who">女性</p><p class="say">「立って歩きなさい。見ていますよ。」</p></div>
-<div><p class="who">ベテラン</p><p class="say">「いつまで座っとる。立って歩け！」</p></div>
-</div>
-</div></section>
-
-<section><div class="in">
-<span class="kicker">画面</span>
-<h2>いま何をすればいいか、<br>ひと目でわかる。</h2>
-<div class="screens">
-<figure><div class="device"><img src="images/plan_h.png" alt="1時間ごとの目標と残り歩数" loading="lazy"></div><figcaption>この1時間の目標</figcaption></figure>
-<figure><div class="device"><img src="images/hourly.png" alt="時間ごとの歩数グラフ" loading="lazy"></div><figcaption>時間ごとの歩数</figcaption></figure>
-<figure><div class="device"><img src="images/total.png" alt="1日の累計グラフ" loading="lazy"></div><figcaption>1日の累計</figcaption></figure>
-</div>
-</div></section>
-
-<section id="face" class="mist"><div class="in two">
+<section id="notice"><div class="in two">
 <div>
-<span class="kicker">文字盤</span>
-<h2>アプリを開かず、<br>手首で確かめる。</h2>
-<p class="body">今日の歩数と、いまの1時間の目標を文字盤に置けます。目標は、時間が変わるたびに切り替わります。</p>
+<span class="kicker">通知で届く</span>
+<h2>忘れていても、<br>向こうから知らせる。</h2>
 </div>
-<div class="face"><img src="images/widget.png" alt="文字盤の表示。2,928歩、11時台の目標552歩" loading="lazy"></div>
+<div class="device"><img src="images/v_wnote2.png" alt="通知。9時台あと800歩、現在300、目標1,100" loading="lazy"></div>
 </div></section>
 
-<section><div class="in">
+<section id="iphone" class="mist"><div class="in two">
+<div>
+<span class="kicker">iPhoneだけでも</span>
+<h2>Apple Watchがなくても、<br>iPhoneで使える。</h2>
+</div>
+<div class="screens" style="grid-template-columns:1fr;max-width:300px;margin:0 auto">
+<figure><div class="device phone"><img src="images/v_ptoday.png" alt="iPhoneの今日の画面。2,200／10,000歩、9時台の目標300／900歩、あと600歩、毎時のグラフ" loading="lazy"></div></figure>
+</div>
+</div></section>
+<section id="modes"><div class="in">
+<span class="kicker">毎時と合計</span>
+<h2>同じ歩数を、<br>2つの見方で。</h2>
+<p class="body">「毎時」は、いまの1時間にやること。「合計」は、今日全体の進み具合。アプリのグラフの右上で切り替えられます。</p>
+<p class="exhead">アプリの実際の画面</p>
+<div class="screens">
+<figure><div class="device"><img src="images/chart_h.png" alt="毎時のグラフ。9時台 1,327歩、予定582歩、+745歩" loading="lazy"></div><figcaption><b>毎時</b>いまの1時間で、あと何歩か</figcaption></figure>
+<figure><div class="device"><img src="images/chart_t.png" alt="合計のグラフ。10時台まで2,480歩、予定1,846歩、+634歩" loading="lazy"></div><figcaption><b>合計</b>今日の計画より進んでいるか</figcaption></figure>
+</div>
+<div class="tbl"><table>
+<thead><tr><th></th><th>毎時</th><th>合計</th></tr></thead>
+<tbody>
+<tr><th>棒の高さ</th><td data-l="毎時">その1時間に歩いた歩数</td><td data-l="合計">0時からの合計</td></tr>
+<tr><th>わかること</th><td data-l="毎時" class="wp">いま、あと何歩か</td><td data-l="合計" class="wp">今日の計画より進んでいるか、遅れているか</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="detail" class="mist"><div class="in">
 <span class="kicker">細かいところ</span>
 <h2>静かに、正確に。</h2>
 <ul class="feat">
-<li><h3>触れば、何歩かわかる</h3><p>グラフのどこをタップしても、その時間の歩数が出ます。クラウンで隣の時間へ動かせます。</p></li>
+<li><h3>歩いた分が、すぐ出る</h3><p>設定の「歩数の数え方」を「すぐ反映」にすると、アプリを開いている間は時計の歩数計も使って、歩いた分をすぐ数字に出します。はじめの設定は「ヘルスケアのみ」で、ヘルスケアと同じ数（数分遅れて増える）です。</p></li>
 <li><h3>数字の理由がわかる</h3><p>目標や残りの行をタップすると、意味と計算式を表示します。</p></li>
 <li><h3>うるさければ、減らせる</h3><p>通知は5種類。種類ごとにオン・オフ、音と振動、間隔と時間帯を選べます。</p></li>
+<li><h3>鳴らし方は2種類</h3><p>催促は「通知」と「アラーム」から選べます。アラームは、止めるまで鳴り続けます（iOS 26以降）。</p></li>
 <li><h3>歩数は外に送らない</h3><p>ヘルスケアの歩数と消費カロリー、歩数計の歩数を読むだけ。書き込みも、外部サーバーへの送信もしません。</p></li>
 </ul>
 </div></section>
 
+
 <section class="end"><div class="in">
 <svg aria-hidden="true"><use href="#logo"/></svg>
-<h2>立て。歩け。あと2分だ。</h2>
-<p>使い方は、すぐ覚えられます。</p>
+<p>無料で使えます。使い方は、すぐ覚えられます。</p>
 <a class="btn" href="guide.html">使い方を見る</a>
 </div></section>
 </main>
-<footer><div class="in"><span>Walk Police（ウォークポリス）</span><nav><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="en/index.html">English</a></nav></div></footer>
-<script>
-{const $=id=>document.getElementById(id),f=n=>n.toLocaleString('ja-JP');
-$('walk').addEventListener('input',e=>{
-  const x=+e.target.value,t=Math.ceil((8000-2480-x)/9),d=t-552;
-  $('w').textContent=f(x);$('t').textContent=f(t);
-  $('d').textContent=d<0?`${-d}歩 減りました`:d>0?`${d}歩 増えました`:'目標どおり。次も同じです';
-  $('b').style.width=Math.min(100,x/1104*100)+'%';
-});}
-</script>
+<footer><div class="in"><span>Walk Police（ウォークポリス）<small class="credit">紹介動画の声：VOICEVOX:九州そら、VOICEVOX:冥鳴ひまり</small></span><nav><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="en/index.html">English</a></nav></div></footer>
+
 </body>
 </html>
